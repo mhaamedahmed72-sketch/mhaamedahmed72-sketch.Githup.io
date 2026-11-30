@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Think Three Academy — Instructor Performance and Student Retention Analytics case study by Mohamed Ahmed Hafez.">
+  <meta name="theme-color" content="#1A2A4C">
+  <title>Think Three Academy | Analytics Case Study</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="../index.html">MAH<span>.</span></a>
+      <div class="nav-links" style="display:flex"><a href="../index.html#projects">Back to Portfolio</a><a class="nav-contact" href="../index.html#contact">Contact</a></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="doc-hero">
+      <div class="container">
+        <p class="eyebrow">ANALYTICS PORTFOLIO / CASE STUDY 01</p>
+        <h1>Think Three Academy<br>Instructor Performance & Student Retention</h1>
+        <p>An end-to-end analytics case study focused on organizing student and group records, defining retention correctly, and building a reporting foundation for academy and instructor-level analysis.</p>
+        <div class="doc-meta"><span>SQL Server</span><span>Power BI</span><span>Excel</span><span>DAX</span></div>
+      </div>
+    </section>
+
+    <section class="doc-content">
+      <div class="container doc-layout">
+        <aside class="doc-sidebar">
+          <strong>CONTENTS</strong>
+          <a href="#overview">Executive Summary</a>
+          <a href="#objectives">Business Objectives</a>
+          <a href="#data">Data & Scope</a>
+          <a href="#definitions">Retention Definitions</a>
+          <a href="#method">Analytical Workflow</a>
+          <a href="#dashboard">Dashboard Design</a>
+          <a href="#insights">Key Considerations</a>
+          <a href="#tools">Tools & Skills</a>
+        </aside>
+        <div>
+          <section class="doc-section" id="overview">
+            <h2>01. Executive Summary</h2>
+            <p>This project explores student activity and instructor performance at Think Three Academy. The objective is to turn operational records into a structured analytical model that supports performance monitoring, student retention analysis, and clearer decision-making.</p>
+            <p>The work combines spreadsheet data preparation, SQL-based data structuring, and Power BI reporting. The analysis distinguishes academy-wide student continuation from continuity with a specific instructor.</p>
+            <div class="callout">Analytical principle: a student marked as retained by the academy should not automatically be counted as retained by the same instructor.</div>
+          </section>
+
+          <section class="doc-section" id="objectives">
+            <h2>02. Business Objectives</h2>
+            <ul>
+              <li>Organize student, group, instructor, and session information into a consistent analytical structure.</li>
+              <li>Monitor student and group activity over time.</li>
+              <li>Analyze instructor-level performance using clearly defined measures.</li>
+              <li>Separate academy retention from instructor-specific continuity.</li>
+              <li>Present results through an accessible Power BI dashboard.</li>
+            </ul>
+          </section>
+
+          <section class="doc-section" id="data">
+            <h2>03. Data & Scope</h2>
+            <p>The project uses academy-related student and group records, alongside a focused instructor-level dataset for Mohamed's own teaching history. The analysis is designed to support both an academy overview and a detailed instructor record.</p>
+            <div class="metric-grid">
+              <div class="metric"><strong>104</strong><span>Instructors in the academy reference data</span></div>
+              <div class="metric"><strong>52</strong><span>Groups in the instructor's working history</span></div>
+              <div class="metric"><strong>400+</strong><span>Students taught across the instructor's experience</span></div>
+            </div>
+            <p>These figures describe different scopes and should not be compared as if they represent the same population or time period.</p>
+          </section>
+
+          <section class="doc-section" id="definitions">
+            <h2>04. Retention Definitions</h2>
+            <h3>Academy Retention</h3>
+            <p><strong>Retention = Yes</strong> means the student continued within the academy. It does not necessarily mean the student stayed with the same instructor.</p>
+            <h3>Instructor-Specific Continuity</h3>
+            <p>This requires comparing the student's group and instructor history across levels or time periods. A student who continues with another instructor is retained by the academy, but is not necessarily continuing with Mohamed.</p>
+            <div class="callout">This distinction is essential to avoid overstating instructor retention or attributing academy-wide continuation to an individual instructor.</div>
+          </section>
+
+          <section class="doc-section" id="method">
+            <h2>05. Analytical Workflow</h2>
+            <ul>
+              <li><strong>Data preparation:</strong> review the Excel sheets, standardize fields, and check record consistency.</li>
+              <li><strong>SQL staging:</strong> load and organize the source data in SQL Server, then create analysis-ready queries.</li>
+              <li><strong>Data modeling:</strong> structure relationships and date-based analysis for Power BI.</li>
+              <li><strong>Measure development:</strong> create DAX measures for student counts, groups, retention, and instructor-focused indicators.</li>
+              <li><strong>Validation:</strong> compare totals and definitions against the source records to reduce misleading results.</li>
+            </ul>
+          </section>
+
+          <section class="doc-section" id="dashboard">
+            <h2>06. Dashboard Design</h2>
+            <p>The planned Power BI report is organized into four analytical views:</p>
+            <ul>
+              <li><strong>Home:</strong> high-level navigation and headline indicators.</li>
+              <li><strong>Academy Data:</strong> academy-level student and instructor overview.</li>
+              <li><strong>Mohamed Instructor Record:</strong> group, student, and performance details for the instructor.</li>
+              <li><strong>Mohamed Retention:</strong> a focused view of academy retention and instructor-specific continuity.</li>
+            </ul>
+            <p>The dashboard is intended to support month-based analysis and comparisons while keeping the scope of each metric explicit.</p>
+          </section>
+
+          <section class="doc-section" id="insights">
+            <h2>07. Key Considerations</h2>
+            <ul>
+              <li>Student records, group records, and unique-student counts are different measures.</li>
+              <li>A student may appear in more than one level or group over time.</li>
+              <li>Retention must be interpreted according to its original business definition.</li>
+              <li>Instructor continuity requires historical instructor/group comparison, not the academy retention flag alone.</li>
+              <li>Every KPI should state its population, time period, and calculation logic.</li>
+            </ul>
+          </section>
+
+          <section class="doc-section" id="tools">
+            <h2>08. Tools & Skills Demonstrated</h2>
+            <div class="tags"><span>Microsoft Excel</span><span>SQL Server</span><span>Power BI</span><span>DAX</span><span>Data Cleaning</span><span>Data Modeling</span><span>Business Analysis</span><span>Data Visualization</span></div>
+            <p style="margin-top:18px">This documentation describes the project structure and analytical definitions. Dashboard screenshots and validated findings can be added as the final report is completed.</p>
+            <a class="back-link" href="../index.html#projects">← Back to portfolio</a>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="../index.html">MAH<span>.</span></a><p>Mohamed Ahmed Hafez · Analytics Portfolio</p><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
